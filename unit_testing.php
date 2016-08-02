@@ -8,7 +8,7 @@ $SITES_NAME_BY_ID = [];
 $TEST_USERNAME = 'test';
 $TEST_PASSWORD = 'test';
 $INDENT = '   ';
-$PAYBOOK_API_KEY = '<API_KEY>';
+$PAYBOOK_API_KEY = 'YOUR_API_KEY';
 $USERNAME = 'PHP_LIBRARY_TEST_USER';
 
 function _print($message, $indents = 0)
