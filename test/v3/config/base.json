@@ -1,0 +1,7 @@
+{
+	"env_url" : "https://syncdev.paybook.com/v1/",
+	"api_key" : "<API_KEY>",
+	"id_user" : "58c19b73894321b2258b457e",
+	"log_calls" : false,
+	"src" : true
+}
