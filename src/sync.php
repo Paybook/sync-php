@@ -94,7 +94,8 @@ class Sync {
 
 function errorHandler($error) {
     if (!method_exists($error, 'get_code')) {
-        print_r($error);
+        // The full exception carries the call arguments, credentials included.
+        echo get_class($error).': '.$error->getMessage().PHP_EOL;
     } else {
         echo "-------ERROR-------".PHP_EOL;
         print_r($error->get_response());
