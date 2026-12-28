@@ -64,7 +64,7 @@
 
   Cuando creamos una cuenta de [Paybook Sync] se nos proporcionó una API Key, por ejemplo:
   ```
-  api_key = 7767a4a04f990e9231bafc949e8ca08a
+  api_key = <API_KEY>
   ```
  Al crear tu cuenta se te proporcionan dos API Keys: ***Producción*** & ***Sandbox***. Las cuales tienen el mismo proposito, ambas nos permiten implementar **Paybook Sync**, pero ***Sandbox*** nos permite hacerlo sin la necesidad de tener credenciales reales de bancos o el SAT.
   
@@ -244,7 +244,7 @@ $token = Sync::auth(
 #### Respuesta:
 ```php
   print_r($token);
-  // #Imprime: { token: "d5b33dcf996ac34fd2fa56782d72bff6"}
+  // #Imprime: { token: "<TOKEN>"}
 ```
 >Puedes ver más acerca de cada uno en [recursos y ejemplos](#recursos-y-ejemplos).
 
@@ -781,9 +781,9 @@ Devuelve:
    "id_job":"5e17c4325d4f6077171c0254",
    "is_new":1,
    "username":"A**********C",
-   "ws":"wss://sync.paybook.com/v1/status/5e17c4325d4f6077171c0254",
-   "status":"https://sync.paybook.com/v1/jobs/5e17c4325d4f6077171c0254/status",
-   "twofa":"https://sync.paybook.com/v1/jobs/5e17c4325d4f6077171c0254/twofa"
+   "ws":"wss://opendata-api.syncfy.com/v1/status/5e17c4325d4f6077171c0254",
+   "status":"https://opendata-api.syncfy.com/v1/jobs/5e17c4325d4f6077171c0254/status",
+   "twofa":"https://opendata-api.syncfy.com/v1/jobs/5e17c4325d4f6077171c0254/twofa"
 }
 ```
 
@@ -858,9 +858,9 @@ $twofaCredential = Sync::run(
   id_job: "5e27c17ce6fea94c7c6b4194",
   is_new: 1,
   username: "t**t",
-  ws: "wss://sync.paybook.com/v1/status/5e27c17ce6fea94c7c6b4194",
-  status: "https://sync.paybook.com/v1/jobs/5e27c17ce6fea94c7c6b4194/status",
-  twofa: "https://sync.paybook.com/v1/jobs/5e27c17ce6fea94c7c6b4194/twofa"
+  ws: "wss://opendata-api.syncfy.com/v1/status/5e27c17ce6fea94c7c6b4194",
+  status: "https://opendata-api.syncfy.com/v1/jobs/5e27c17ce6fea94c7c6b4194/status",
+  twofa: "https://opendata-api.syncfy.com/v1/jobs/5e27c17ce6fea94c7c6b4194/twofa"
 }
 */
 ```
@@ -884,7 +884,7 @@ $response = Sync::run(
   },
   {
       code: 410,
-      address: "https://sync.paybook.com/v1/jobs/5e27c17ce6fea94c7c6b4194/twofa",
+      address: "https://opendata-api.syncfy.com/v1/jobs/5e27c17ce6fea94c7c6b4194/twofa",
       twofa: [
           {
               name: "token",
@@ -941,7 +941,7 @@ $response = Sync::run(
   },
   {
       code: 410,
-      address: "https://sync.paybook.com/v1/jobs/5e27c17ce6fea94c7c6b4194/twofa",
+      address: "https://opendata-api.syncfy.com/v1/jobs/5e27c17ce6fea94c7c6b4194/twofa",
       twofa: [
           {
               name: "token",
